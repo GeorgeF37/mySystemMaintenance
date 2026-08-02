@@ -7,8 +7,6 @@ The project started as a collection of personal utilities but is evolving into a
 ## Current Features
 
 - 📱 Android phone backups (Samsung MTP)
-- 📚 Kindle sync and book conversion (planned)
-- 🎥 Video merging utilities (planned)
 - 🖥️ System health reporting (planned)
 - 🔋 Battery and hardware diagnostics (planned)
 - 📶 Network and Wi-Fi diagnostics (planned)
